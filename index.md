@@ -6,7 +6,10 @@ layout: default
 
 <br>
 
-My name is Divyansh. I am a software engineer at Meta - working for PyTorch. I enjoy large scale AI Infra and RecSys systems. I graduated from New York University and BITS Pilani.
+My name is Divyansh.\
+I am a software engineer at Meta, working for PyTorch.\
+I enjoy large scale AI Infra and RecSys systems.\
+I graduated from New York University and BITS Pilani.\
 
 <br>
 
