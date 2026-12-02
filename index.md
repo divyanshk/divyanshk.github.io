@@ -8,7 +8,8 @@ layout: default
 
 <center>
 My name is Divyansh.<br>
-I am a software engineer at Meta, working for PyTorch.<br>
+I am a MTS at Astrocade, building the future of fun.<br>
+Previously I was at Meta, working for PyTorch/Instagram/Facebook.<br>
 I enjoy large scale AI Infra and RecSys systems.<br>
 I graduated from New York University and BITS Pilani.<br>
 </center>
